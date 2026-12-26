@@ -1,0 +1,23 @@
+.panel {
+  background: #fffdf8;
+  border: 1px solid #e7dfd2;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.panel h2 {
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.code {
+  direction: ltr;
+  text-align: left;
+  background: #23201b;
+  color: #ffe9b8;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 13px;
+  overflow-x: auto;
+}

@@ -1,0 +1,38 @@
+.panel {
+  height: 100%;
+  background: #fffdf8;
+  border: 1px solid #e7dfd2;
+  border-radius: 20px;
+  padding: 20px;
+}
+
+.panel h2 {
+  font-size: 19px;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed #e7dfd2;
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.row small {
+  display: block;
+  color: #7a7264;
+  font-weight: 600;
+}

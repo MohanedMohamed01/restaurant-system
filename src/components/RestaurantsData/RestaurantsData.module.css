@@ -1,0 +1,87 @@
+.tableWrap {
+  background: #fffdf8;
+  border: 1px solid #e7dfd2;
+  border-radius: 20px;
+  padding: 8px 16px;
+  overflow-x: auto;
+}
+
+.tableWrap th {
+  white-space: nowrap;
+  color: #5d564a;
+}
+
+.tableWrap td {
+  white-space: nowrap;
+}
+
+.status {
+  border-radius: 99px;
+  padding: 5px 13px;
+  font-size: 12px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.pending {
+  background: #fff3cd;
+  color: #7a5510;
+}
+
+.active {
+  background: #d9f2e2;
+  color: #17663a;
+}
+
+.suspended {
+  background: #f8d7da;
+  color: #842029;
+}
+
+.expired {
+  background: #e2e3e5;
+  color: #41464b;
+}
+
+.empty {
+  background: #fffdf8;
+  border: 1px dashed #ddd3c2;
+  border-radius: 18px;
+  padding: 40px;
+  text-align: center;
+  color: #7a7264;
+  font-weight: 700;
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+
+  body * {
+    visibility: visible !important;
+  }
+
+  button,
+  input {
+    display: none !important;
+  }
+
+  .tableWrap {
+    border: 0;
+    border-radius: 0;
+    padding: 0;
+    overflow: visible;
+  }
+
+  .tableWrap table {
+    width: 100%;
+    font-size: 11px;
+  }
+
+  .tableWrap th,
+  .tableWrap td {
+    white-space: normal;
+  }
+}

@@ -1,0 +1,119 @@
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #6f6759;
+}
+
+.legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.legend i {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(165px, 1fr));
+  gap: 14px;
+}
+
+.table {
+  border: 2px solid #e7dfd2;
+  background: #fffdf8;
+  border-radius: 20px;
+  padding: 14px;
+  text-align: center;
+}
+
+.main {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  color: inherit;
+}
+
+.number {
+  width: 54px;
+  height: 54px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #f3ead9;
+  font-size: 22px;
+  font-weight: 800;
+  margin-bottom: 6px;
+}
+
+.main small {
+  color: #7a7264;
+  font-weight: 600;
+}
+
+.reserve {
+  margin-top: 10px;
+  border: 1px solid #ddd3c2;
+  background: #fff;
+  border-radius: 99px;
+  padding: 4px 16px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.free {
+  border-color: #b9d8c2;
+  background: #f2fbf4;
+}
+
+.free .number,
+.legend .free {
+  background: #2e9e5b;
+  color: #fff;
+}
+
+.occupied {
+  border-color: #f0c9a8;
+  background: #fff7ef;
+}
+
+.occupied .number,
+.legend .occupied {
+  background: #e67e22;
+  color: #fff;
+}
+
+.waiting {
+  border-color: #f2b8b5;
+  background: #fff3f2;
+}
+
+.waiting .number,
+.legend .waiting {
+  background: #c0392b;
+  color: #fff;
+}
+
+.reserved {
+  border-color: #bcd0f5;
+  background: #f2f6ff;
+}
+
+.reserved .number,
+.legend .reserved {
+  background: #3b6fd4;
+  color: #fff;
+}
