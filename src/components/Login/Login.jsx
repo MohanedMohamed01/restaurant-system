@@ -27,7 +27,7 @@ function Login() {
       return;
     }
     setMode('login');
-    setMessage('تم تسجيل المطعم. استنى موافقة صاحب السيستم وبعدين سجل دخول.');
+    setMessage('تم تسجيل المطعم. استنى موافقة مهند وبعدين سجل دخول.');
   };
 
   const fillDemo = (email, password) => {
@@ -105,15 +105,9 @@ function Login() {
         </form>
 
         <div className={styles.demo}>
-          <p>حسابات تجريبية للتجربة:</p>
-          <button type="button" onClick={() => fillDemo('admin@system.com', 'admin123')}>
-            صاحب السيستم
-          </button>
+          <p>عايز تجرب السيستم؟</p>
           <button type="button" onClick={() => fillDemo('demo@restaurant.com', '123456')}>
-            مطعم مفعّل
-          </button>
-          <button type="button" onClick={() => fillDemo('baraka@restaurant.com', '123456')}>
-            مطعم مستني الموافقة
+            جرّب كمطعم مفعّل
           </button>
         </div>
       </div>
